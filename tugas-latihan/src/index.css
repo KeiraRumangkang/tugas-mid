@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lilac: #C8A2C8;
+  --color-lilac-light: #E6CCFF;
+  --color-lilac-dark: #9B72CF;
+}
